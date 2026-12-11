@@ -206,7 +206,7 @@ function setAtPath(doc, path, value) {
 }
 
 function* evalWith(literal, env) {
-  const mods = literal.with.slice(0, 1);
+  const mods = literal.with;
   function* apply(index, ctx, e) {
     if (index === mods.length) {
       const inner = { ...literal, with: [] };
